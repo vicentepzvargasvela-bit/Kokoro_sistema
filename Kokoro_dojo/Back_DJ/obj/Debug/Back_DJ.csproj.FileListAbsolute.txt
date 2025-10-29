@@ -1,0 +1,6 @@
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\bin\Debug\Back_DJ.dll
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\bin\Debug\Back_DJ.pdb
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\obj\Debug\Back_DJ.csproj.AssemblyReference.cache
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\obj\Debug\Back_DJ.csproj.CoreCompileInputs.cache
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\obj\Debug\Back_DJ.dll
+C:\Users\vicen\Documents\Kokoro_dojo\Back_DJ\obj\Debug\Back_DJ.pdb

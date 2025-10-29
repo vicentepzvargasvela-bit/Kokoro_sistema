@@ -1,0 +1,14 @@
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\bin\Debug\Kokoro_dojo_sistema.exe.config
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\bin\Debug\Kokoro_dojo_sistema.exe
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\bin\Debug\Kokoro_dojo_sistema.pdb
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\bin\Debug\Back_DJ.dll
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\bin\Debug\Back_DJ.pdb
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.csproj.AssemblyReference.cache
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.Kokorodj.resources
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.Properties.Resources.resources
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.csproj.GenerateResource.cache
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.csproj.CoreCompileInputs.cache
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_d.4A650E66.Up2Date
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.exe
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.pdb
+C:\Users\vicen\Documents\Kokoro_dojo\Kokoro_dojo_sistema\obj\Debug\Kokoro_dojo_sistema.exe.config
